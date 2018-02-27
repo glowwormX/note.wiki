@@ -1,4 +1,5 @@
 java.util.concurrent
+# 线程池
 ```java
 public interface Executor
 ```
@@ -106,3 +107,6 @@ public class ThreadPoolExecutorTest {
 	}
 }
 ```
+
+
+# 重入锁 可以反复进入、可中断
