@@ -1,6 +1,6 @@
 ### 映射器  
-Mybatis传多个参数（三种解决方案）
-https://www.2cto.com/database/201409/338155.html
+Mybatis传多个参数（三种解决方案）   
+https://www.2cto.com/database/201409/338155.html   
 1、sql标签，引用其他id标签的sql语句（去重复，laravel模板引擎）  
 2、级联操作  
 assiciation 一对一  
